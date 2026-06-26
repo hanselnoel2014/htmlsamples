@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a3a5c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 16px;
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+#info {
+  color: #aaa;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.btn-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.throwBtn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+}
+
+#throwBtn1 { background: #f39c12; color: #0d0d1a; }
+#throwBtn1:hover  { background: #e67e22; }
+#throwBtn1:active { transform: scale(0.95); }
+
+canvas {
+  border-radius: 16px;
+  background: #1a6fbd;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+}
+
+#angleDisplay {
+  color: #aaa;
+  margin-top: 12px;
+  font-size: 1rem;
+  display: flex;
+  gap: 24px;
+}
+
+#angleDisplay span { font-weight: bold; }
+
+#clickBox {
+  margin-top: 14px;
+  padding: 16px 32px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  user-select: none;
+}
+
+#clickBox span {
+  color: #f39c12;
+  font-size: 1.4rem;
+}

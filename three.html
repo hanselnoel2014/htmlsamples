@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ball Launcher</title>
+  <link rel="stylesheet" href="three.css">
+</head>
+<body>
+
+  <h1>🚀 Ball Launcher</h1>
+  <div class="btn-row">
+    <button class="throwBtn" id="throwBtn1" onclick="launchLeft()">🎯 Launcher 1</button>
+  </div>
+  <canvas id="canvas"></canvas>
+  <div id="angleDisplay">
+    <span>🟠 Angle: <span id="angle1">—</span></span>
+  </div>
+
+  <div id="clickBox">
+    Launcher 1 fired: <span id="clickCount">0</span> times
+  </div>
+
+  <script src="three.js"></script>
+</body>
+</html>
